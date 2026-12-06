@@ -1,0 +1,9 @@
+﻿scope,comparison,method,metric,from_queries,to_queries,own,retained_queries_original_rows,common,query_change,within_query_change
+C,both,A,ap,2,1,0.625,0.75,0.75,0.125,0.0
+C,both,A,auc,2,1,0.375,0.75,0.75,0.375,0.0
+C,both,A,d_strict,2,1,-0.09027777777777779,0.06944444444444442,0.06944444444444442,0.1597222222222222,0.0
+C,both,A,d_ties,2,1,-0.0625,0.125,0.125,0.1875,0.0
+C,both,B,ap,1,1,0.5,0.5,0.5,0.0,0.0
+C,both,B,auc,1,1,0.5,0.5,0.5,0.0,0.0
+C,both,B,d_strict,1,1,-0.18055555555555558,-0.18055555555555558,-0.18055555555555558,0.0,0.0
+C,both,B,d_ties,1,1,0.0,0.0,0.0,0.0,0.0

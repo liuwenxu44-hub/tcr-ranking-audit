@@ -1,0 +1,14 @@
+{
+  "status": "insufficient_evidence",
+  "required": [
+    "specified_additive_logistic_objective",
+    "separable_features",
+    "positive_penalty_all_slopes",
+    "intercept_as_specified",
+    "both_endpoint_effective_weights_balanced",
+    "nonempty_positive_total_weight",
+    "same_training_design_and_fit_scope"
+  ],
+  "evidence": {},
+  "meaning": "Checklist of documented assumptions only. Declared conditions are not independent proof of training history, numerical convergence, or exactly constant exported scores."
+}

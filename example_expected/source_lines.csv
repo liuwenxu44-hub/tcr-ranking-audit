@@ -1,0 +1,13 @@
+﻿query,candidate,method,roster_record,score_record
+Q1,one,A,2,2
+Q1,two,A,3,3
+Q1,three,A,4,4
+Q1,four,A,5,5
+Q1,one,B,2,6
+Q1,two,B,3,7
+Q1,three,B,4,8
+Q1,four,B,5,9
+Q2,one,A,6,10
+Q2,two,A,7,11
+Q2,one,B,6,12
+Q3,three,B,8,13

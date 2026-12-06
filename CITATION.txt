@@ -1,0 +1,1 @@
+Liu W, Zheng Y, Liu Z. TCR ranking audit: average precision, score ties and candidate coverage. Public software edition 1.0.0 (2026). https://github.com/liuwenxu44-hub/tcr-ranking-audit/releases/tag/v1.0.0

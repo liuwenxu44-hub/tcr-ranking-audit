@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An open-source audit of average precision, tied scores, and candidate coverage.">
+<title>TCR Ranking Audit</title>
+<style>
+:root{color-scheme:light;--ink:#13252e;--muted:#405760;--paper:#f8faf8;--line:#c7d8d2;--teal:#086659}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}main{max-width:66rem;margin:auto;padding:clamp(1.25rem,5vw,4rem)}header{border-bottom:1px solid var(--line);padding-bottom:2rem}h1{font-size:clamp(2.55rem,8vw,5rem);line-height:1.05;letter-spacing:-.055em;margin:.3em 0}h2{line-height:1.2}p{max-width:65ch}a{color:var(--teal);text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--teal);outline-offset:4px}.eyebrow{font-size:.83rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}.lede{color:var(--muted);font-size:1.2rem}.links{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.5rem}.primary{background:var(--teal);border-radius:.5rem;color:white;padding:.65rem 1rem;text-decoration:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1rem}article{padding:1rem;border:1px solid var(--line);border-radius:.55rem;background:white}article strong{display:block;font-size:1.9rem;font-variant-numeric:tabular-nums}article p,.quiet{color:var(--muted)}pre{padding:1rem;background:#e8f0ed;border-radius:.5rem;overflow:auto}footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem}
+</style>
+</head>
+<body><main>
+<header><span class="eyebrow">Open-source evaluation toolkit · v1.0.0</span><h1>TCR Ranking Audit</h1>
+<p class="lede">When two methods rank different candidates or tie at different rates, their average precision can tell different stories. Audit the ranking and the candidates it actually covers.</p>
+<nav class="links" aria-label="Project resources"><a class="primary" href="https://github.com/liuwenxu44-hub/tcr-ranking-audit">View source on GitHub</a><a href="https://github.com/liuwenxu44-hub/tcr-ranking-audit/releases/tag/v1.0.0">Download v1.0.0</a></nav>
+</header>
+<section><h2>One synthetic query, three reference points</h2><p>Method A has observed AP <strong>0.750</strong> on invented query Q1. The expected AP depends on how the baseline handles tied scores.</p>
+<div class="grid"><article><strong>0.500</strong><b>Constant score</b><p>All candidates tie. The baseline equals the fraction labeled positive.</p></article>
+<article><strong>0.681</strong><b>Strict random order</b><p>Randomly rank every candidate without ties.</p></article>
+<article><strong>0.625</strong><b>Tie-preserving randomization</b><p>Randomly assign the observed scores, keeping the same pattern of tied blocks.</p></article></div></section>
+<section><h2>Try the example</h2><p>Download or clone the repository. From its root, with Python 3.12 or newer:</p><pre><code>python src/audit.py tables example demo</code></pre>
+<p>Compare <a href="https://github.com/liuwenxu44-hub/tcr-ranking-audit/tree/v1.0.0/example_expected">the expected output</a> with your results. The tool reports coverage alongside AP and lets you compare methods on the candidates both scored.</p></section>
+<footer class="quiet">MIT licensed. This release contains code and invented examples only. Its diagnostics do not establish biological recognition or statistical significance.</footer>
+</main></body></html>

@@ -1,0 +1,14 @@
+{
+  "coverage_denominator": "provided roster",
+  "metric": "Noninterpolated binary AP. Equal query weights, two classes required. All ties enter together. Exact saved decimal equality.",
+  "references": "All equal = prevalence. Strict = uniform total order. Ties = permute observed scores across all entries within query, preserving ordered block sizes. Differences are observed minus reference.",
+  "applicability": "Descriptive scoring references only. No test of biological association or external independence. The conditional reference depends on each score distribution. Test data cannot certify a training theorem.",
+  "empty": "Blank metrics mean not estimable. Queries with one class are excluded from all diagnostic means. Check denominators before comparing.",
+  "groups": {
+    "both": [
+      "A",
+      "B"
+    ]
+  },
+  "pairs": []
+}

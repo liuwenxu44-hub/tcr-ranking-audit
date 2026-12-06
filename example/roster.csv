@@ -1,0 +1,8 @@
+query,candidate,label
+Q1,one,1
+Q1,two,0
+Q1,three,0
+Q1,four,1
+Q2,one,0
+Q2,two,1
+Q3,three,1

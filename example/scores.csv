@@ -1,0 +1,13 @@
+query,candidate,method,score
+Q1,one,A,2
+Q1,two,A,1
+Q1,three,A,1
+Q1,four,A,1
+Q1,one,B,1
+Q1,two,B,1
+Q1,three,B,1
+Q1,four,B,1
+Q2,one,A,1
+Q2,two,A,0
+Q2,one,B,
+Q3,three,B,0

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite this software version and the original sources for any data used.
+title: 'TCR ranking audit: average precision, score ties and candidate coverage'
+type: software
+version: 1.0.0
+authors:
+- given-names: Wenxu
+  family-names: Liu
+- given-names: Yipan
+  family-names: Zheng
+- given-names: Zhe
+  family-names: Liu
+license: MIT
+keywords:
+- average precision
+- ranking
+- coverage
+- reproducibility
+- tied scores
+repository-code: https://github.com/liuwenxu44-hub/tcr-ranking-audit

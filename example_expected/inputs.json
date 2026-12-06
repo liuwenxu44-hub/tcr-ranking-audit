@@ -1,0 +1,23 @@
+{
+  "config": {
+    "query_definition": "One abstract list per query, ranked by the recorded score",
+    "methods": [
+      "A",
+      "B"
+    ],
+    "groups": {
+      "both": [
+        "A",
+        "B"
+      ]
+    },
+    "complete_roster": true,
+    "direction": "higher",
+    "training_evidence": {}
+  },
+  "hashes": {
+    "config.json": "82edf516cd2a99a9fb2835b7ce6249d49180810a1a3de739479825be1aa9254f",
+    "roster.csv": "c28dd005db487de009faceb358abd491aa84e9262c3dac3a7c38fef8bce31bc0",
+    "scores.csv": "9527524915e9da423f1aa14f2ba43aefe6de27d0fe02b5fa6d90591956658bad"
+  }
+}

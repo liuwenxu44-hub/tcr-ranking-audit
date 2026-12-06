@@ -1,0 +1,4 @@
+﻿scope,comparison,members,eligible_set,entities,unequal_label_frequencies,only_negative,only_positive,max_abs_gap,training_conditions
+B,individual,A,dc6058a5c2209eea4df61e166aa6cef439cf92d6340434e974ec5b21c5475d41,4,2,1,1,1,unknown from evaluation scores
+B,individual,B,5167bb3bd246f458694db89b753d0e9e95114057cabcfc2ce765d38f347eda36,4,4,2,2,1,unknown from evaluation scores
+C,both,A|B,5167bb3bd246f458694db89b753d0e9e95114057cabcfc2ce765d38f347eda36,4,4,2,2,1,unknown from evaluation scores
